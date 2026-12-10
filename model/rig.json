@@ -1,1073 +1,1073 @@
 {
-  "modelName": "Cyber Idol · NB3 Live2D (langcore studio swap)",
-  "version": "3.0.0-commercial-nb3-full",
-  "canvasWidth": 864,
-  "canvasHeight": 1152,
-  "headPivot": [
+ "modelName": "Cyber Idol · NB3 Live2D (langcore studio swap)",
+ "version": "3.0.0-commercial-nb3-full",
+ "canvasWidth": 864,
+ "canvasHeight": 1152,
+ "headPivot": [
+  0.5,
+  0.2604166666666667
+ ],
+ "neckPivot": [
+  0.5,
+  0.2777777777777778
+ ],
+ "eyeLCenter": [
+  0.5335648148148148,
+  0.19618055555555555
+ ],
+ "eyeRCenter": [
+  0.46412037037037035,
+  0.19618055555555555
+ ],
+ "mouthCenter": [
+  0.4994212962962963,
+  0.22960069444444445
+ ],
+ "parts": [
+  {
+   "id": "back_hair",
+   "name": "Back Hair (3-Step)",
+   "nameZh": "后发（三段摆锤）",
+   "group": "hair",
+   "zIndex": 0,
+   "pivot": [
     0.5,
-    0.2604166666666667
-  ],
-  "neckPivot": [
+    0.13020833333333334
+   ],
+   "meshCols": 24,
+   "meshRows": 20,
+   "src": "./model/parts/back_hair.png",
+   "bounds": {
+    "x": 189,
+    "y": 119,
+    "w": 484,
+    "h": 476
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "ribbon_R",
+   "name": "Left Dangling Side Strap (ribbon_R substitute)",
+   "nameZh": "右垂坠机能飘带",
+   "group": "accessory",
+   "zIndex": 1,
+   "pivot": [
+    0.3587962962962963,
+    0.4947916666666667
+   ],
+   "meshCols": 6,
+   "meshRows": 12,
+   "src": "./model/parts/ribbon_R.png",
+   "bounds": {
+    "x": 296,
+    "y": 519,
+    "w": 88,
+    "h": 222
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "arm_R",
+   "name": "Right Arm & Sleeve",
+   "nameZh": "右臂与机能蓬蓬袖",
+   "group": "body",
+   "zIndex": 2,
+   "pivot": [
+    0.3611111111111111,
+    0.3411458333333333
+   ],
+   "meshCols": 10,
+   "meshRows": 14,
+   "src": "./model/parts/arm_R.png",
+   "bounds": {
+    "x": 196,
+    "y": 365,
+    "w": 170,
+    "h": 333
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "arm_L",
+   "name": "Left Arm & Sleeve",
+   "nameZh": "左臂与机能蓬蓬袖",
+   "group": "body",
+   "zIndex": 3,
+   "pivot": [
+    0.6388888888888888,
+    0.3411458333333333
+   ],
+   "meshCols": 10,
+   "meshRows": 14,
+   "src": "./model/parts/arm_L.png",
+   "bounds": {
+    "x": 499,
+    "y": 365,
+    "w": 165,
+    "h": 333
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "body_inner",
+   "name": "Inner LC Crop & Legs",
+   "nameZh": "内搭躯干与腿部",
+   "group": "body",
+   "zIndex": 4,
+   "pivot": [
     0.5,
     0.2777777777777778
-  ],
-  "eyeLCenter": [
-    0.5648148148148148,
-    0.19444444444444445
-  ],
-  "eyeRCenter": [
+   ],
+   "meshCols": 16,
+   "meshRows": 64,
+   "src": "./model/parts/body_inner.png",
+   "bounds": {
+    "x": 293,
+    "y": 255,
+    "w": 277,
+    "h": 870
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "neck_shadow",
+   "name": "Dynamic Chin Shadow",
+   "nameZh": "动态下颌颈影",
+   "group": "body",
+   "zIndex": 5,
+   "pivot": [
+    0.5,
+    0.2517361111111111
+   ],
+   "meshCols": 6,
+   "meshRows": 4,
+   "clipBy": "body_inner",
+   "src": "./model/parts/neck_shadow.png",
+   "bounds": {
+    "x": 406,
+    "y": 277,
+    "w": 51,
+    "h": 29
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "skirt_pleated",
+   "name": "Pleated Skirt (Cloth)",
+   "nameZh": "独立百褶裙摆（布料物理）",
+   "group": "body",
+   "zIndex": 6,
+   "pivot": [
+    0.5,
+    0.4817708333333333
+   ],
+   "meshCols": 20,
+   "meshRows": 16,
+   "src": "./model/parts/skirt_pleated.png",
+   "bounds": {
+    "x": 290,
+    "y": 501,
+    "w": 284,
+    "h": 204
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "jacket_torso",
+   "name": "White Tech Jacket",
+   "nameZh": "白色机能风短外套",
+   "group": "body",
+   "zIndex": 7,
+   "pivot": [
+    0.5,
+    0.3472222222222222
+   ],
+   "meshCols": 14,
+   "meshRows": 12,
+   "src": "./model/parts/jacket_torso.png",
+   "bounds": {
+    "x": 257,
+    "y": 302,
+    "w": 349,
+    "h": 341
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "strap_R",
+   "name": "Front Belt Strap R",
+   "nameZh": "右肩垂坠菱环带",
+   "group": "accessory",
+   "zIndex": 8,
+   "pivot": [
+    0.4212962962962963,
+    0.4600694444444444
+   ],
+   "meshCols": 4,
+   "meshRows": 12,
+   "src": "./model/parts/strap_R.png",
+   "bounds": {
+    "x": 298,
+    "y": 521,
+    "w": 84,
+    "h": 219
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "strap_L",
+   "name": "Front Belt Strap L",
+   "nameZh": "左肩垂坠菱环带",
+   "group": "accessory",
+   "zIndex": 9,
+   "pivot": [
+    0.5775462962962963,
+    0.4600694444444444
+   ],
+   "meshCols": 4,
+   "meshRows": 12,
+   "src": "./model/parts/strap_L.png",
+   "bounds": {
+    "x": 482,
+    "y": 521,
+    "w": 83,
+    "h": 219
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "hip_pouch_ribbon_L",
+   "name": "Right Dangling Side Strap (hip_pouch substitute)",
+   "nameZh": "腰包、蓝牌与 LC 飘带",
+   "group": "accessory",
+   "zIndex": 10,
+   "pivot": [
+    0.6481481481481481,
+    0.4991319444444444
+   ],
+   "meshCols": 10,
+   "meshRows": 16,
+   "src": "./model/parts/hip_pouch_ribbon_L.png",
+   "bounds": {
+    "x": 479,
+    "y": 520,
+    "w": 88,
+    "h": 222
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "cat_ear_R",
+   "name": "Headset & Holo Ribbon R (cat_ear substitute)",
+   "nameZh": "右机械发光猫耳",
+   "group": "accessory",
+   "zIndex": 11,
+   "pivot": [
+    0.4513888888888889,
+    0.0998263888888889
+   ],
+   "meshCols": 6,
+   "meshRows": 6,
+   "src": "./model/parts/cat_ear_R.png",
+   "bounds": {
+    "x": 287,
+    "y": 50,
+    "w": 159,
+    "h": 218
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "cat_ear_L",
+   "name": "Headset & Holo Ribbon L (cat_ear substitute)",
+   "nameZh": "左机械发光猫耳",
+   "group": "accessory",
+   "zIndex": 12,
+   "pivot": [
+    0.5486111111111112,
+    0.0998263888888889
+   ],
+   "meshCols": 6,
+   "meshRows": 6,
+   "src": "./model/parts/cat_ear_L.png",
+   "bounds": {
+    "x": 419,
+    "y": 50,
+    "w": 157,
+    "h": 248
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "ear_R",
+   "name": "Right Ear (NB3 Rear)",
+   "nameZh": "右耳（反视差景深）",
+   "group": "head",
+   "zIndex": 13,
+   "pivot": [
+    0.44907407407407407,
+    0.2013888888888889
+   ],
+   "meshCols": 4,
+   "meshRows": 4,
+   "src": "./model/parts/ear_R.png",
+   "bounds": {
+    "x": 357,
+    "y": 213,
+    "w": 38,
+    "h": 51
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "ear_L",
+   "name": "Left Ear (NB3 Rear)",
+   "nameZh": "左耳（反视差景深）",
+   "group": "head",
+   "zIndex": 14,
+   "pivot": [
+    0.5509259259259259,
+    0.2013888888888889
+   ],
+   "meshCols": 4,
+   "meshRows": 4,
+   "src": "./model/parts/ear_L.png",
+   "bounds": {
+    "x": 469,
+    "y": 214,
+    "w": 37,
+    "h": 50
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "face_base",
+   "name": "Earless Face (4x4 Bezier)",
+   "nameZh": "无耳脸部底模（四阶贝塞尔）",
+   "group": "head",
+   "zIndex": 15,
+   "pivot": [
+    0.5,
+    0.2604166666666667
+   ],
+   "meshCols": 14,
+   "meshRows": 14,
+   "src": "./model/parts/face_base.png",
+   "bounds": {
+    "x": 362,
+    "y": 129,
+    "w": 140,
+    "h": 170
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "nose",
+   "name": "Nose (+2.5D Parallax)",
+   "nameZh": "鼻尖（高景深视差）",
+   "group": "face",
+   "zIndex": 16,
+   "pivot": [
+    0.4988425925925926,
+    0.21354166666666666
+   ],
+   "meshCols": 2,
+   "meshRows": 2,
+   "src": "./model/parts/nose.png",
+   "bounds": {
+    "x": 423,
+    "y": 238,
+    "w": 17,
+    "h": 18
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_sclera",
+   "name": "Right Sclera (Mask)",
+   "nameZh": "右眼眼白（蒙版）",
+   "group": "face",
+   "zIndex": 17,
+   "pivot": [
     0.43171296296296297,
     0.19444444444444445
-  ],
-  "mouthCenter": [
+   ],
+   "meshCols": 10,
+   "meshRows": 8,
+   "src": "./model/parts/eye_R_sclera.png",
+   "bounds": {
+    "x": 375,
+    "y": 194,
+    "w": 63,
+    "h": 59
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_L_sclera",
+   "name": "Left Sclera (Mask)",
+   "nameZh": "左眼眼白（蒙版）",
+   "group": "face",
+   "zIndex": 18,
+   "pivot": [
+    0.5648148148148148,
+    0.19444444444444445
+   ],
+   "meshCols": 10,
+   "meshRows": 8,
+   "src": "./model/parts/eye_L_sclera.png",
+   "bounds": {
+    "x": 426,
+    "y": 194,
+    "w": 58,
+    "h": 59
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_iris",
+   "name": "Right Iris (Jelly)",
+   "nameZh": "右眼虹膜（果冻物理）",
+   "group": "face",
+   "zIndex": 19,
+   "pivot": [
+    0.43171296296296297,
+    0.19444444444444445
+   ],
+   "meshCols": 6,
+   "meshRows": 6,
+   "clipBy": "eye_R_sclera",
+   "src": "./model/parts/eye_R_iris.png",
+   "bounds": {
+    "x": 376,
+    "y": 192,
+    "w": 59,
+    "h": 62
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_L_iris",
+   "name": "Left Iris (Jelly)",
+   "nameZh": "左眼虹膜（果冻物理）",
+   "group": "face",
+   "zIndex": 20,
+   "pivot": [
+    0.5648148148148148,
+    0.19444444444444445
+   ],
+   "meshCols": 6,
+   "meshRows": 6,
+   "clipBy": "eye_L_sclera",
+   "src": "./model/parts/eye_L_iris.png",
+   "bounds": {
+    "x": 438,
+    "y": 190,
+    "w": 72,
+    "h": 62
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_highlight_sub",
+   "name": "Right Sub-Sparkle",
+   "nameZh": "右眼青光次高光",
+   "group": "face",
+   "zIndex": 21,
+   "pivot": [
+    0.43171296296296297,
+    0.19444444444444445
+   ],
+   "meshCols": 4,
+   "meshRows": 4,
+   "clipBy": "eye_R_sclera",
+   "src": "./model/parts/eye_R_highlight_sub.png",
+   "bounds": {
+    "x": 389,
+    "y": 224,
+    "w": 27,
+    "h": 14
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_L_highlight_sub",
+   "name": "Left Sub-Sparkle",
+   "nameZh": "左眼青光次高光",
+   "group": "face",
+   "zIndex": 22,
+   "pivot": [
+    0.5648148148148148,
+    0.19444444444444445
+   ],
+   "meshCols": 4,
+   "meshRows": 4,
+   "clipBy": "eye_L_sclera",
+   "src": "./model/parts/eye_L_highlight_sub.png",
+   "bounds": {
+    "x": 447,
+    "y": 223,
+    "w": 29,
+    "h": 15
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_highlight_main",
+   "name": "Right Jelly Highlight",
+   "nameZh": "右眼果冻主高光",
+   "group": "face",
+   "zIndex": 23,
+   "pivot": [
+    0.43171296296296297,
+    0.19444444444444445
+   ],
+   "meshCols": 4,
+   "meshRows": 4,
+   "clipBy": "eye_R_sclera",
+   "src": "./model/parts/eye_R_highlight_main.png",
+   "bounds": {
+    "x": 386,
+    "y": 216,
+    "w": 32,
+    "h": 20
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_L_highlight_main",
+   "name": "Left Jelly Highlight",
+   "nameZh": "左眼果冻主高光",
+   "group": "face",
+   "zIndex": 24,
+   "pivot": [
+    0.5648148148148148,
+    0.19444444444444445
+   ],
+   "meshCols": 4,
+   "meshRows": 4,
+   "clipBy": "eye_L_sclera",
+   "src": "./model/parts/eye_L_highlight_main.png",
+   "bounds": {
+    "x": 445,
+    "y": 219,
+    "w": 33,
+    "h": 16
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_starry",
+   "name": "Right LangCore Star",
+   "nameZh": "右眼语核星芒（星星眼）",
+   "group": "face",
+   "zIndex": 25,
+   "pivot": [
+    0.43171296296296297,
+    0.19444444444444445
+   ],
+   "meshCols": 4,
+   "meshRows": 4,
+   "clipBy": "eye_R_sclera",
+   "src": "./model/parts/eye_R_starry.png",
+   "bounds": {
+    "x": 352,
+    "y": 177,
+    "w": 74,
+    "h": 83
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_L_starry",
+   "name": "Left LangCore Star",
+   "nameZh": "左眼语核星芒（星星眼）",
+   "group": "face",
+   "zIndex": 26,
+   "pivot": [
+    0.5648148148148148,
+    0.19444444444444445
+   ],
+   "meshCols": 4,
+   "meshRows": 4,
+   "clipBy": "eye_L_sclera",
+   "src": "./model/parts/eye_L_starry.png",
+   "bounds": {
+    "x": 440,
+    "y": 178,
+    "w": 72,
+    "h": 83
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_lashes_lower",
+   "name": "Right Lower Lash",
+   "nameZh": "右眼下睫毛",
+   "group": "face",
+   "zIndex": 27,
+   "pivot": [
+    0.43171296296296297,
+    0.19444444444444445
+   ],
+   "meshCols": 6,
+   "meshRows": 2,
+   "src": "./model/parts/eye_R_lashes_lower.png",
+   "bounds": {
+    "x": 387,
+    "y": 231,
+    "w": 49,
+    "h": 21
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_L_lashes_lower",
+   "name": "Left Lower Lash",
+   "nameZh": "左眼下睫毛",
+   "group": "face",
+   "zIndex": 28,
+   "pivot": [
+    0.5648148148148148,
+    0.19444444444444445
+   ],
+   "meshCols": 6,
+   "meshRows": 2,
+   "src": "./model/parts/eye_L_lashes_lower.png",
+   "bounds": {
+    "x": 428,
+    "y": 231,
+    "w": 39,
+    "h": 20
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_lashes_upper",
+   "name": "Right Upper Lash",
+   "nameZh": "右眼上睫毛（路径变形）",
+   "group": "face",
+   "zIndex": 29,
+   "pivot": [
+    0.43171296296296297,
+    0.19444444444444445
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./model/parts/eye_R_lashes_upper.png",
+   "bounds": {
+    "x": 370,
+    "y": 201,
+    "w": 53,
+    "h": 40
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_L_lashes_upper",
+   "name": "Left Upper Lash",
+   "nameZh": "左眼上睫毛（路径变形）",
+   "group": "face",
+   "zIndex": 30,
+   "pivot": [
+    0.5648148148148148,
+    0.19444444444444445
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./model/parts/eye_L_lashes_upper.png",
+   "bounds": {
+    "x": 440,
+    "y": 194,
+    "w": 54,
+    "h": 47
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_crease",
+   "name": "Right Double Eyelid",
+   "nameZh": "右眼双眼皮褶皱",
+   "group": "face",
+   "zIndex": 31,
+   "pivot": [
+    0.43171296296296297,
+    0.19444444444444445
+   ],
+   "meshCols": 6,
+   "meshRows": 2,
+   "src": "./model/parts/eye_R_crease.png",
+   "bounds": {
+    "x": 0,
+    "y": 0,
+    "w": 5,
+    "h": 5
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_L_crease",
+   "name": "Left Double Eyelid",
+   "nameZh": "左眼双眼皮褶皱",
+   "group": "face",
+   "zIndex": 32,
+   "pivot": [
+    0.5648148148148148,
+    0.19444444444444445
+   ],
+   "meshCols": 6,
+   "meshRows": 2,
+   "src": "./model/parts/eye_L_crease.png",
+   "bounds": {
+    "x": 0,
+    "y": 0,
+    "w": 5,
+    "h": 5
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_closed",
+   "name": "Right Closed Smile",
+   "nameZh": "右眼微笑闭眼",
+   "group": "face",
+   "zIndex": 33,
+   "pivot": [
+    0.43171296296296297,
+    0.19444444444444445
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./model/parts/eye_R_closed.png",
+   "bounds": {
+    "x": 371,
+    "y": 211,
+    "w": 51,
+    "h": 26
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_L_closed",
+   "name": "Left Closed Smile",
+   "nameZh": "左眼微笑闭眼",
+   "group": "face",
+   "zIndex": 34,
+   "pivot": [
+    0.5648148148148148,
+    0.19444444444444445
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./model/parts/eye_L_closed.png",
+   "bounds": {
+    "x": 442,
+    "y": 211,
+    "w": 51,
+    "h": 26
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_cavity",
+   "name": "Mouth Cavity (Mask)",
+   "nameZh": "口腔内壁（蒙版）",
+   "group": "face",
+   "zIndex": 35,
+   "pivot": [
     0.4994212962962963,
     0.22960069444444445
-  ],
-  "parts": [
-    {
-      "id": "back_hair",
-      "name": "Back Hair (3-Step)",
-      "nameZh": "后发（三段摆锤）",
-      "group": "hair",
-      "zIndex": 0,
-      "pivot": [
-        0.5,
-        0.13020833333333334
-      ],
-      "meshCols": 16,
-      "meshRows": 14,
-      "src": "./model/parts/back_hair.png",
-      "bounds": {
-        "x": 189,
-        "y": 119,
-        "w": 484,
-        "h": 476
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "ribbon_R",
-      "name": "Left Dangling Side Strap (ribbon_R substitute)",
-      "nameZh": "右垂坠机能飘带",
-      "group": "accessory",
-      "zIndex": 1,
-      "pivot": [
-        0.3587962962962963,
-        0.4947916666666667
-      ],
-      "meshCols": 6,
-      "meshRows": 12,
-      "src": "./model/parts/ribbon_R.png",
-      "bounds": {
-        "x": 296,
-        "y": 519,
-        "w": 88,
-        "h": 222
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "arm_R",
-      "name": "Right Arm & Sleeve",
-      "nameZh": "右臂与机能蓬蓬袖",
-      "group": "body",
-      "zIndex": 2,
-      "pivot": [
-        0.3611111111111111,
-        0.3411458333333333
-      ],
-      "meshCols": 10,
-      "meshRows": 14,
-      "src": "./model/parts/arm_R.png",
-      "bounds": {
-        "x": 196,
-        "y": 375,
-        "w": 170,
-        "h": 323
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "arm_L",
-      "name": "Left Arm & Sleeve",
-      "nameZh": "左臂与机能蓬蓬袖",
-      "group": "body",
-      "zIndex": 3,
-      "pivot": [
-        0.6388888888888888,
-        0.3411458333333333
-      ],
-      "meshCols": 10,
-      "meshRows": 14,
-      "src": "./model/parts/arm_L.png",
-      "bounds": {
-        "x": 499,
-        "y": 375,
-        "w": 165,
-        "h": 323
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "body_inner",
-      "name": "Inner LC Crop & Legs",
-      "nameZh": "内搭躯干与腿部",
-      "group": "body",
-      "zIndex": 4,
-      "pivot": [
-        0.5,
-        0.2777777777777778
-      ],
-      "meshCols": 16,
-      "meshRows": 36,
-      "src": "./model/parts/body_inner.png",
-      "bounds": {
-        "x": 293,
-        "y": 270,
-        "w": 277,
-        "h": 855
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "neck_shadow",
-      "name": "Dynamic Chin Shadow",
-      "nameZh": "动态下颌颈影",
-      "group": "body",
-      "zIndex": 5,
-      "pivot": [
-        0.5,
-        0.2517361111111111
-      ],
-      "meshCols": 6,
-      "meshRows": 4,
-      "clipBy": "body_inner",
-      "src": "./model/parts/neck_shadow.png",
-      "bounds": {
-        "x": 406,
-        "y": 277,
-        "w": 51,
-        "h": 29
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "skirt_pleated",
-      "name": "Pleated Skirt (Cloth)",
-      "nameZh": "独立百褶裙摆（布料物理）",
-      "group": "body",
-      "zIndex": 6,
-      "pivot": [
-        0.5,
-        0.4817708333333333
-      ],
-      "meshCols": 16,
-      "meshRows": 14,
-      "src": "./model/parts/skirt_pleated.png",
-      "bounds": {
-        "x": 290,
-        "y": 501,
-        "w": 284,
-        "h": 204
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "jacket_torso",
-      "name": "White Tech Jacket",
-      "nameZh": "白色机能风短外套",
-      "group": "body",
-      "zIndex": 7,
-      "pivot": [
-        0.5,
-        0.3472222222222222
-      ],
-      "meshCols": 14,
-      "meshRows": 12,
-      "src": "./model/parts/jacket_torso.png",
-      "bounds": {
-        "x": 257,
-        "y": 302,
-        "w": 349,
-        "h": 318
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "strap_R",
-      "name": "Front Belt Strap R",
-      "nameZh": "右肩垂坠菱环带",
-      "group": "accessory",
-      "zIndex": 8,
-      "pivot": [
-        0.4212962962962963,
-        0.4600694444444444
-      ],
-      "meshCols": 4,
-      "meshRows": 12,
-      "src": "./model/parts/strap_R.png",
-      "bounds": {
-        "x": 298,
-        "y": 521,
-        "w": 84,
-        "h": 219
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "strap_L",
-      "name": "Front Belt Strap L",
-      "nameZh": "左肩垂坠菱环带",
-      "group": "accessory",
-      "zIndex": 9,
-      "pivot": [
-        0.5775462962962963,
-        0.4600694444444444
-      ],
-      "meshCols": 4,
-      "meshRows": 12,
-      "src": "./model/parts/strap_L.png",
-      "bounds": {
-        "x": 482,
-        "y": 521,
-        "w": 83,
-        "h": 219
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "hip_pouch_ribbon_L",
-      "name": "Right Dangling Side Strap (hip_pouch substitute)",
-      "nameZh": "腰包、蓝牌与 LC 飘带",
-      "group": "accessory",
-      "zIndex": 10,
-      "pivot": [
-        0.6481481481481481,
-        0.4991319444444444
-      ],
-      "meshCols": 10,
-      "meshRows": 16,
-      "src": "./model/parts/hip_pouch_ribbon_L.png",
-      "bounds": {
-        "x": 479,
-        "y": 520,
-        "w": 88,
-        "h": 222
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "cat_ear_R",
-      "name": "Headset & Holo Ribbon R (cat_ear substitute)",
-      "nameZh": "右机械发光猫耳",
-      "group": "accessory",
-      "zIndex": 11,
-      "pivot": [
-        0.4513888888888889,
-        0.0998263888888889
-      ],
-      "meshCols": 6,
-      "meshRows": 6,
-      "src": "./model/parts/cat_ear_R.png",
-      "bounds": {
-        "x": 287,
-        "y": 58,
-        "w": 155,
-        "h": 210
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "cat_ear_L",
-      "name": "Headset & Holo Ribbon L (cat_ear substitute)",
-      "nameZh": "左机械发光猫耳",
-      "group": "accessory",
-      "zIndex": 12,
-      "pivot": [
-        0.5486111111111112,
-        0.0998263888888889
-      ],
-      "meshCols": 6,
-      "meshRows": 6,
-      "src": "./model/parts/cat_ear_L.png",
-      "bounds": {
-        "x": 422,
-        "y": 58,
-        "w": 154,
-        "h": 240
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "ear_R",
-      "name": "Right Ear (NB3 Rear)",
-      "nameZh": "右耳（反视差景深）",
-      "group": "head",
-      "zIndex": 13,
-      "pivot": [
-        0.44907407407407407,
-        0.2013888888888889
-      ],
-      "meshCols": 4,
-      "meshRows": 4,
-      "src": "./model/parts/ear_R.png",
-      "bounds": {
-        "x": 357,
-        "y": 213,
-        "w": 38,
-        "h": 51
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "ear_L",
-      "name": "Left Ear (NB3 Rear)",
-      "nameZh": "左耳（反视差景深）",
-      "group": "head",
-      "zIndex": 14,
-      "pivot": [
-        0.5509259259259259,
-        0.2013888888888889
-      ],
-      "meshCols": 4,
-      "meshRows": 4,
-      "src": "./model/parts/ear_L.png",
-      "bounds": {
-        "x": 469,
-        "y": 214,
-        "w": 37,
-        "h": 50
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "face_base",
-      "name": "Earless Face (4x4 Bezier)",
-      "nameZh": "无耳脸部底模（四阶贝塞尔）",
-      "group": "head",
-      "zIndex": 15,
-      "pivot": [
-        0.5,
-        0.2604166666666667
-      ],
-      "meshCols": 14,
-      "meshRows": 14,
-      "src": "./model/parts/face_base.png",
-      "bounds": {
-        "x": 362,
-        "y": 129,
-        "w": 140,
-        "h": 170
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "nose",
-      "name": "Nose (+2.5D Parallax)",
-      "nameZh": "鼻尖（高景深视差）",
-      "group": "face",
-      "zIndex": 16,
-      "pivot": [
-        0.5,
-        0.2126736111111111
-      ],
-      "meshCols": 2,
-      "meshRows": 2,
-      "src": "./model/parts/nose.png",
-      "bounds": {
-        "x": 0,
-        "y": 0,
-        "w": 5,
-        "h": 5
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_R_sclera",
-      "name": "Right Sclera (Mask)",
-      "nameZh": "右眼眼白（蒙版）",
-      "group": "face",
-      "zIndex": 17,
-      "pivot": [
-        0.43171296296296297,
-        0.19444444444444445
-      ],
-      "meshCols": 8,
-      "meshRows": 4,
-      "src": "./model/parts/eye_R_sclera.png",
-      "bounds": {
-        "x": 375,
-        "y": 194,
-        "w": 63,
-        "h": 59
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_L_sclera",
-      "name": "Left Sclera (Mask)",
-      "nameZh": "左眼眼白（蒙版）",
-      "group": "face",
-      "zIndex": 18,
-      "pivot": [
-        0.5648148148148148,
-        0.19444444444444445
-      ],
-      "meshCols": 8,
-      "meshRows": 4,
-      "src": "./model/parts/eye_L_sclera.png",
-      "bounds": {
-        "x": 426,
-        "y": 194,
-        "w": 58,
-        "h": 59
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_R_iris",
-      "name": "Right Iris (Jelly)",
-      "nameZh": "右眼虹膜（果冻物理）",
-      "group": "face",
-      "zIndex": 19,
-      "pivot": [
-        0.43171296296296297,
-        0.19444444444444445
-      ],
-      "meshCols": 6,
-      "meshRows": 6,
-      "clipBy": "eye_R_sclera",
-      "src": "./model/parts/eye_R_iris.png",
-      "bounds": {
-        "x": 381,
-        "y": 206,
-        "w": 42,
-        "h": 37
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_L_iris",
-      "name": "Left Iris (Jelly)",
-      "nameZh": "左眼虹膜（果冻物理）",
-      "group": "face",
-      "zIndex": 20,
-      "pivot": [
-        0.5648148148148148,
-        0.19444444444444445
-      ],
-      "meshCols": 6,
-      "meshRows": 6,
-      "clipBy": "eye_L_sclera",
-      "src": "./model/parts/eye_L_iris.png",
-      "bounds": {
-        "x": 442,
-        "y": 208,
-        "w": 40,
-        "h": 34
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_R_highlight_sub",
-      "name": "Right Sub-Sparkle",
-      "nameZh": "右眼青光次高光",
-      "group": "face",
-      "zIndex": 21,
-      "pivot": [
-        0.43171296296296297,
-        0.19444444444444445
-      ],
-      "meshCols": 4,
-      "meshRows": 4,
-      "clipBy": "eye_R_sclera",
-      "src": "./model/parts/eye_R_highlight_sub.png",
-      "bounds": {
-        "x": 389,
-        "y": 224,
-        "w": 27,
-        "h": 14
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_L_highlight_sub",
-      "name": "Left Sub-Sparkle",
-      "nameZh": "左眼青光次高光",
-      "group": "face",
-      "zIndex": 22,
-      "pivot": [
-        0.5648148148148148,
-        0.19444444444444445
-      ],
-      "meshCols": 4,
-      "meshRows": 4,
-      "clipBy": "eye_L_sclera",
-      "src": "./model/parts/eye_L_highlight_sub.png",
-      "bounds": {
-        "x": 447,
-        "y": 223,
-        "w": 29,
-        "h": 15
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_R_highlight_main",
-      "name": "Right Jelly Highlight",
-      "nameZh": "右眼果冻主高光",
-      "group": "face",
-      "zIndex": 23,
-      "pivot": [
-        0.43171296296296297,
-        0.19444444444444445
-      ],
-      "meshCols": 4,
-      "meshRows": 4,
-      "clipBy": "eye_R_sclera",
-      "src": "./model/parts/eye_R_highlight_main.png",
-      "bounds": {
-        "x": 386,
-        "y": 216,
-        "w": 32,
-        "h": 20
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_L_highlight_main",
-      "name": "Left Jelly Highlight",
-      "nameZh": "左眼果冻主高光",
-      "group": "face",
-      "zIndex": 24,
-      "pivot": [
-        0.5648148148148148,
-        0.19444444444444445
-      ],
-      "meshCols": 4,
-      "meshRows": 4,
-      "clipBy": "eye_L_sclera",
-      "src": "./model/parts/eye_L_highlight_main.png",
-      "bounds": {
-        "x": 445,
-        "y": 219,
-        "w": 33,
-        "h": 16
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_R_starry",
-      "name": "Right LangCore Star",
-      "nameZh": "右眼语核星芒（星星眼）",
-      "group": "face",
-      "zIndex": 25,
-      "pivot": [
-        0.43171296296296297,
-        0.19444444444444445
-      ],
-      "meshCols": 4,
-      "meshRows": 4,
-      "clipBy": "eye_R_sclera",
-      "src": "./model/parts/eye_R_starry.png",
-      "bounds": {
-        "x": 352,
-        "y": 177,
-        "w": 74,
-        "h": 83
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_L_starry",
-      "name": "Left LangCore Star",
-      "nameZh": "左眼语核星芒（星星眼）",
-      "group": "face",
-      "zIndex": 26,
-      "pivot": [
-        0.5648148148148148,
-        0.19444444444444445
-      ],
-      "meshCols": 4,
-      "meshRows": 4,
-      "clipBy": "eye_L_sclera",
-      "src": "./model/parts/eye_L_starry.png",
-      "bounds": {
-        "x": 440,
-        "y": 178,
-        "w": 72,
-        "h": 83
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_R_lashes_lower",
-      "name": "Right Lower Lash",
-      "nameZh": "右眼下睫毛",
-      "group": "face",
-      "zIndex": 27,
-      "pivot": [
-        0.43171296296296297,
-        0.19444444444444445
-      ],
-      "meshCols": 6,
-      "meshRows": 2,
-      "src": "./model/parts/eye_R_lashes_lower.png",
-      "bounds": {
-        "x": 387,
-        "y": 231,
-        "w": 49,
-        "h": 21
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_L_lashes_lower",
-      "name": "Left Lower Lash",
-      "nameZh": "左眼下睫毛",
-      "group": "face",
-      "zIndex": 28,
-      "pivot": [
-        0.5648148148148148,
-        0.19444444444444445
-      ],
-      "meshCols": 6,
-      "meshRows": 2,
-      "src": "./model/parts/eye_L_lashes_lower.png",
-      "bounds": {
-        "x": 428,
-        "y": 231,
-        "w": 39,
-        "h": 20
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_R_lashes_upper",
-      "name": "Right Upper Lash",
-      "nameZh": "右眼上睫毛（路径变形）",
-      "group": "face",
-      "zIndex": 29,
-      "pivot": [
-        0.43171296296296297,
-        0.19444444444444445
-      ],
-      "meshCols": 8,
-      "meshRows": 4,
-      "src": "./model/parts/eye_R_lashes_upper.png",
-      "bounds": {
-        "x": 370,
-        "y": 201,
-        "w": 53,
-        "h": 40
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_L_lashes_upper",
-      "name": "Left Upper Lash",
-      "nameZh": "左眼上睫毛（路径变形）",
-      "group": "face",
-      "zIndex": 30,
-      "pivot": [
-        0.5648148148148148,
-        0.19444444444444445
-      ],
-      "meshCols": 8,
-      "meshRows": 4,
-      "src": "./model/parts/eye_L_lashes_upper.png",
-      "bounds": {
-        "x": 440,
-        "y": 194,
-        "w": 54,
-        "h": 47
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_R_crease",
-      "name": "Right Double Eyelid",
-      "nameZh": "右眼双眼皮褶皱",
-      "group": "face",
-      "zIndex": 31,
-      "pivot": [
-        0.43171296296296297,
-        0.19444444444444445
-      ],
-      "meshCols": 6,
-      "meshRows": 2,
-      "src": "./model/parts/eye_R_crease.png",
-      "bounds": {
-        "x": 0,
-        "y": 0,
-        "w": 5,
-        "h": 5
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_L_crease",
-      "name": "Left Double Eyelid",
-      "nameZh": "左眼双眼皮褶皱",
-      "group": "face",
-      "zIndex": 32,
-      "pivot": [
-        0.5648148148148148,
-        0.19444444444444445
-      ],
-      "meshCols": 6,
-      "meshRows": 2,
-      "src": "./model/parts/eye_L_crease.png",
-      "bounds": {
-        "x": 0,
-        "y": 0,
-        "w": 5,
-        "h": 5
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_R_closed",
-      "name": "Right Closed Smile",
-      "nameZh": "右眼微笑闭眼",
-      "group": "face",
-      "zIndex": 33,
-      "pivot": [
-        0.43171296296296297,
-        0.19444444444444445
-      ],
-      "meshCols": 8,
-      "meshRows": 4,
-      "src": "./model/parts/eye_R_closed.png",
-      "bounds": {
-        "x": 371,
-        "y": 211,
-        "w": 51,
-        "h": 26
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_L_closed",
-      "name": "Left Closed Smile",
-      "nameZh": "左眼微笑闭眼",
-      "group": "face",
-      "zIndex": 34,
-      "pivot": [
-        0.5648148148148148,
-        0.19444444444444445
-      ],
-      "meshCols": 8,
-      "meshRows": 4,
-      "src": "./model/parts/eye_L_closed.png",
-      "bounds": {
-        "x": 442,
-        "y": 211,
-        "w": 51,
-        "h": 26
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "mouth_cavity",
-      "name": "Mouth Cavity (Mask)",
-      "nameZh": "口腔内壁（蒙版）",
-      "group": "face",
-      "zIndex": 35,
-      "pivot": [
-        0.4994212962962963,
-        0.22960069444444445
-      ],
-      "meshCols": 8,
-      "meshRows": 6,
-      "src": "./model/parts/mouth_cavity.png",
-      "bounds": {
-        "x": 408,
-        "y": 247,
-        "w": 48,
-        "h": 36
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "mouth_tongue",
-      "name": "Mouth Tongue",
-      "nameZh": "舌头（蒙版裁剪）",
-      "group": "face",
-      "zIndex": 36,
-      "pivot": [
-        0.4994212962962963,
-        0.22960069444444445
-      ],
-      "meshCols": 6,
-      "meshRows": 4,
-      "clipBy": "mouth_cavity",
-      "src": "./model/parts/mouth_tongue.png",
-      "bounds": {
-        "x": 413,
-        "y": 260,
-        "w": 38,
-        "h": 23
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "mouth_teeth",
-      "name": "Upper Teeth",
-      "nameZh": "上排牙齿（蒙版裁剪）",
-      "group": "face",
-      "zIndex": 37,
-      "pivot": [
-        0.4994212962962963,
-        0.22960069444444445
-      ],
-      "meshCols": 6,
-      "meshRows": 2,
-      "clipBy": "mouth_cavity",
-      "src": "./model/parts/mouth_teeth.png",
-      "bounds": {
-        "x": 415,
-        "y": 250,
-        "w": 34,
-        "h": 13
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "mouth_lip_open",
-      "name": "Open Lip Outline",
-      "nameZh": "张口唇线（A/I/E）",
-      "group": "face",
-      "zIndex": 38,
-      "pivot": [
-        0.4994212962962963,
-        0.22960069444444445
-      ],
-      "meshCols": 8,
-      "meshRows": 6,
-      "src": "./model/parts/mouth_lip_open.png",
-      "bounds": {
-        "x": 408,
-        "y": 247,
-        "w": 48,
-        "h": 36
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "mouth_pout",
-      "name": "Rounded Pout O/U",
-      "nameZh": "嘟嘴圆唇（O/U 专用）",
-      "group": "face",
-      "zIndex": 39,
-      "pivot": [
-        0.4994212962962963,
-        0.22960069444444445
-      ],
-      "meshCols": 6,
-      "meshRows": 6,
-      "src": "./model/parts/mouth_pout.png",
-      "bounds": {
-        "x": 417,
-        "y": 247,
-        "w": 30,
-        "h": 34
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "mouth_closed",
-      "name": "Closed Lip Line",
-      "nameZh": "闭口微笑唇线",
-      "group": "face",
-      "zIndex": 40,
-      "pivot": [
-        0.4994212962962963,
-        0.22960069444444445
-      ],
-      "meshCols": 8,
-      "meshRows": 4,
-      "src": "./model/parts/mouth_closed.png",
-      "bounds": {
-        "x": 418,
-        "y": 257,
-        "w": 27,
-        "h": 15
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "brow_R",
-      "name": "Right Eyebrow (Path)",
-      "nameZh": "右眉毛（三点曲线）",
-      "group": "face",
-      "zIndex": 41,
-      "pivot": [
-        0.4340277777777778,
-        0.1779513888888889
-      ],
-      "meshCols": 8,
-      "meshRows": 2,
-      "src": "./model/parts/brow_R.png",
-      "bounds": {
-        "x": 370,
-        "y": 193,
-        "w": 53,
-        "h": 32
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "brow_L",
-      "name": "Left Eyebrow (Path)",
-      "nameZh": "左眉毛（三点曲线）",
-      "group": "face",
-      "zIndex": 42,
-      "pivot": [
-        0.5648148148148148,
-        0.1779513888888889
-      ],
-      "meshCols": 8,
-      "meshRows": 2,
-      "src": "./model/parts/brow_L.png",
-      "bounds": {
-        "x": 439,
-        "y": 193,
-        "w": 55,
-        "h": 32
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "hair_side_R",
-      "name": "Right Side Hair (3-Step)",
-      "nameZh": "右侧发（独立三段摆）",
-      "group": "hair",
-      "zIndex": 43,
-      "pivot": [
-        0.4722222222222222,
-        0.109375
-      ],
-      "meshCols": 10,
-      "meshRows": 14,
-      "src": "./model/parts/hair_side_R.png",
-      "bounds": {
-        "x": 350,
-        "y": 109,
-        "w": 87,
-        "h": 204
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "hair_side_L",
-      "name": "Left Side Hair (3-Step)",
-      "nameZh": "左侧发（独立三段摆）",
-      "group": "hair",
-      "zIndex": 44,
-      "pivot": [
-        0.5254629629629629,
-        0.109375
-      ],
-      "meshCols": 10,
-      "meshRows": 14,
-      "src": "./model/parts/hair_side_L.png",
-      "bounds": {
-        "x": 426,
-        "y": 109,
-        "w": 87,
-        "h": 203
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "hair_bangs",
-      "name": "Center Bangs & Crown",
-      "nameZh": "中刘海与头顶发冠",
-      "group": "hair",
-      "zIndex": 45,
-      "pivot": [
-        0.5,
-        0.11284722222222222
-      ],
-      "meshCols": 14,
-      "meshRows": 12,
-      "src": "./model/parts/hair_bangs.png",
-      "bounds": {
-        "x": 343,
-        "y": 96,
-        "w": 177,
-        "h": 167
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "ahoge",
-      "name": "Bouncy Ahoge",
-      "nameZh": "独立呆毛（高弹物理）",
-      "group": "hair",
-      "zIndex": 46,
-      "pivot": [
-        0.4930555555555556,
-        0.09722222222222222
-      ],
-      "meshCols": 6,
-      "meshRows": 6,
-      "src": "./model/parts/ahoge.png",
-      "bounds": {
-        "x": 397,
-        "y": 53,
-        "w": 59,
-        "h": 65
-      },
-      "visible": true,
-      "opacity": 1
-    }
-  ]
+   ],
+   "meshCols": 8,
+   "meshRows": 6,
+   "src": "./model/parts/mouth_cavity.png",
+   "bounds": {
+    "x": 408,
+    "y": 247,
+    "w": 48,
+    "h": 36
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_tongue",
+   "name": "Mouth Tongue",
+   "nameZh": "舌头（蒙版裁剪）",
+   "group": "face",
+   "zIndex": 36,
+   "pivot": [
+    0.4994212962962963,
+    0.22960069444444445
+   ],
+   "meshCols": 6,
+   "meshRows": 4,
+   "clipBy": "mouth_cavity",
+   "src": "./model/parts/mouth_tongue.png",
+   "bounds": {
+    "x": 413,
+    "y": 260,
+    "w": 38,
+    "h": 23
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_teeth",
+   "name": "Upper Teeth",
+   "nameZh": "上排牙齿（蒙版裁剪）",
+   "group": "face",
+   "zIndex": 37,
+   "pivot": [
+    0.4994212962962963,
+    0.22960069444444445
+   ],
+   "meshCols": 6,
+   "meshRows": 2,
+   "clipBy": "mouth_cavity",
+   "src": "./model/parts/mouth_teeth.png",
+   "bounds": {
+    "x": 415,
+    "y": 250,
+    "w": 34,
+    "h": 13
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_lip_open",
+   "name": "Open Lip Outline",
+   "nameZh": "张口唇线（A/I/E）",
+   "group": "face",
+   "zIndex": 38,
+   "pivot": [
+    0.4994212962962963,
+    0.22960069444444445
+   ],
+   "meshCols": 8,
+   "meshRows": 6,
+   "src": "./model/parts/mouth_lip_open.png",
+   "bounds": {
+    "x": 408,
+    "y": 247,
+    "w": 48,
+    "h": 36
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_pout",
+   "name": "Rounded Pout O/U",
+   "nameZh": "嘟嘴圆唇（O/U 专用）",
+   "group": "face",
+   "zIndex": 39,
+   "pivot": [
+    0.4994212962962963,
+    0.22960069444444445
+   ],
+   "meshCols": 6,
+   "meshRows": 6,
+   "src": "./model/parts/mouth_pout.png",
+   "bounds": {
+    "x": 417,
+    "y": 247,
+    "w": 30,
+    "h": 34
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_closed",
+   "name": "Closed Lip Line",
+   "nameZh": "闭口微笑唇线",
+   "group": "face",
+   "zIndex": 40,
+   "pivot": [
+    0.4994212962962963,
+    0.22960069444444445
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./model/parts/mouth_closed.png",
+   "bounds": {
+    "x": 418,
+    "y": 257,
+    "w": 27,
+    "h": 15
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "brow_R",
+   "name": "Right Eyebrow (Path)",
+   "nameZh": "右眉毛（三点曲线）",
+   "group": "face",
+   "zIndex": 41,
+   "pivot": [
+    0.4340277777777778,
+    0.1779513888888889
+   ],
+   "meshCols": 8,
+   "meshRows": 2,
+   "src": "./model/parts/brow_R.png",
+   "bounds": {
+    "x": 374,
+    "y": 192,
+    "w": 50,
+    "h": 24
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "brow_L",
+   "name": "Left Eyebrow (Path)",
+   "nameZh": "左眉毛（三点曲线）",
+   "group": "face",
+   "zIndex": 42,
+   "pivot": [
+    0.5648148148148148,
+    0.1779513888888889
+   ],
+   "meshCols": 8,
+   "meshRows": 2,
+   "src": "./model/parts/brow_L.png",
+   "bounds": {
+    "x": 437,
+    "y": 191,
+    "w": 49,
+    "h": 24
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "hair_side_R",
+   "name": "Right Side Hair (3-Step)",
+   "nameZh": "右侧发（独立三段摆）",
+   "group": "hair",
+   "zIndex": 43,
+   "pivot": [
+    0.4722222222222222,
+    0.109375
+   ],
+   "meshCols": 10,
+   "meshRows": 14,
+   "src": "./model/parts/hair_side_R.png",
+   "bounds": {
+    "x": 350,
+    "y": 109,
+    "w": 87,
+    "h": 204
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "hair_side_L",
+   "name": "Left Side Hair (3-Step)",
+   "nameZh": "左侧发（独立三段摆）",
+   "group": "hair",
+   "zIndex": 44,
+   "pivot": [
+    0.5254629629629629,
+    0.109375
+   ],
+   "meshCols": 10,
+   "meshRows": 14,
+   "src": "./model/parts/hair_side_L.png",
+   "bounds": {
+    "x": 426,
+    "y": 109,
+    "w": 87,
+    "h": 214
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "hair_bangs",
+   "name": "Center Bangs & Crown",
+   "nameZh": "中刘海与头顶发冠",
+   "group": "hair",
+   "zIndex": 45,
+   "pivot": [
+    0.5,
+    0.11284722222222222
+   ],
+   "meshCols": 14,
+   "meshRows": 12,
+   "src": "./model/parts/hair_bangs.png",
+   "bounds": {
+    "x": 343,
+    "y": 96,
+    "w": 177,
+    "h": 167
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "ahoge",
+   "name": "Bouncy Ahoge",
+   "nameZh": "独立呆毛（高弹物理）",
+   "group": "hair",
+   "zIndex": 46,
+   "pivot": [
+    0.4930555555555556,
+    0.09722222222222222
+   ],
+   "meshCols": 6,
+   "meshRows": 6,
+   "src": "./model/parts/ahoge.png",
+   "bounds": {
+    "x": 397,
+    "y": 53,
+    "w": 59,
+    "h": 65
+   },
+   "visible": true,
+   "opacity": 1
+  }
+ ]
 }
